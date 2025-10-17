@@ -1,4 +1,4 @@
-Certainly! Here's a minimal HTML structure that fulfills your request to display "Hello World from Varun!" on a simple web page.
+Here's a simple HTML application that displays "Hello World" on a web page. You can copy and paste this code into a text editor and save it with a `.html` extension (e.g., `hello_world.html`). Then, open it in a web browser to see the output.
 
 ```html
 <!DOCTYPE html>
@@ -6,18 +6,34 @@ Certainly! Here's a minimal HTML structure that fulfills your request to display
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello World App</title>
+    <title>Hello World Demo</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello World from Varun!</h1>
+    <h1>Hello World</h1>
 </body>
 </html>
 ```
 
 ### Explanation:
-- The `<!DOCTYPE html>` declaration defines this document as an HTML5 document.
-- The `<html>` tag is the root of the HTML document with a language attribute set to English.
-- The `<head>` section includes the character set, viewport settings for responsive design, and the title of the page.
-- The `<body>` contains an `<h1>` heading that displays the desired message: "Hello World from Varun!".
 
-You can copy and paste this code into an HTML file (e.g., `index.html`) and open it with a web browser to see the output.
+- **DOCTYPE**: Declares the document type as HTML5.
+- **html**: The root element of the HTML page, with a language attribute set to English.
+- **head**: Contains meta-information about the document, such as character set and viewport settings for responsive design, as well as the title of the page.
+- **style**: Includes internal CSS to center the "Hello World" message and improve the appearance of the page.
+- **body**: Contains an `<h1>` element that displays the text "Hello World".
+
+This creates a minimalistic and visually centered display of "Hello World".
